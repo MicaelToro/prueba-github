@@ -1,5 +1,5 @@
 // funciones.c
-
+#include <math.h>
 #include <stdio.h>
 #include "funciones.h"
 
@@ -128,3 +128,4 @@ void validarDemanda(int tiempoTotal, int recursosTotales, int tiempoDisponible, 
     if(tiempoTotal > tiempoDisponible || recursosTotales > recursosDisponibles)
         *cumple = 0;
 }
+
